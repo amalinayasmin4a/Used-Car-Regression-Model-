@@ -76,4 +76,4 @@ e. XGBoost --> best model
 
 Multiple regression models were evaluated, with the final model selected based on accuracy, generalization, and interpretability.
 
-Build a dashboard (Looker/Streamlit) for real-time valuations.
+
